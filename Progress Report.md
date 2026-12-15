@@ -70,6 +70,6 @@ Design choice: final prices are recomputed in code, so they never depend on the 
 ## 8. Deliverables
 
 - Functional prototype: `streamlit run app.py`
-- Source code: GitHub repository (link to add)
+  - Source code: https://github.com/abdaallaaldareh01-alt/ai-building-inspector
 - Demo video: 3 to 4 minutes, following `DEMO_SCRIPT.md`
 - This report
