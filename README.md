@@ -61,7 +61,7 @@ Open http://localhost:8501, enter a property name, upload photos, label each pho
 
 ```bash
 pip install -r requirements-dev.txt
-python -m pytest -q tests          # 25 tests, no API key needed (uses a fake Gemini client)
+python -m pytest -q tests          # 27 tests, no API key needed (uses a fake Gemini client)
 ```
 
 Accuracy evaluation on labeled images (needs an API key):
