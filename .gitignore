@@ -1,0 +1,19 @@
+# أسرار: لا ترفعها أبداً
+.env
+*.key
+
+# بيانات محلية
+inspections.db
+dataset/
+
+# بايثون
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.streamlit/secrets.toml
+
+# نظام
+.DS_Store
+Thumbs.db
