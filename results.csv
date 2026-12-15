@@ -1,0 +1,13 @@
+﻿file,expected,predicted,correct,max_severity,cost_jod,seconds,error
+dataset\crack\major_cls01_013.jpg,crack,crack,True,urgent,20,5.2,
+dataset\crack\major_cls01_020.jpg,crack,crack,True,high,20,4.4,
+dataset\crack\major_cls01_030.jpg,crack,crack,True,medium,20,5.5,
+dataset\crack\minor_cls02_006.jpg,crack,crack,True,medium,20,5.0,
+dataset\crack\minor_cls02_031.jpg,crack,crack,True,medium,20,3.4,
+dataset\crack\minor_cls02_046.jpg,crack,crack,True,medium,20,3.8,
+dataset\normal\cls04_015.jpg,normal,,True,,0,1.5,
+dataset\normal\cls04_016.jpg,normal,,True,,0,1.5,
+dataset\normal\cls04_017.jpg,normal,,True,,0,1.9,
+dataset\peel\cls03_018.jpg,peel,peel,True,low,20,3.1,
+dataset\peel\cls03_020.jpg,peel,damp,False,medium,24.0,2.9,
+dataset\peel\cls03_046.jpg,peel,peel,True,medium,20,6.0,

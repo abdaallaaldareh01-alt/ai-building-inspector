@@ -1,0 +1,11 @@
+{
+  "images_total": 12,
+  "images_failed": 0,
+  "accuracy": 0.917,
+  "per_class_recall": {
+    "crack": 1.0,
+    "normal": 1.0,
+    "peel": 0.667
+  },
+  "false_positive_rate_on_normal": 0.0
+}
